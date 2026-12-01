@@ -114,14 +114,6 @@ Busco sempre evoluir em **boas práticas**, **organização**, **clean code** e 
 ## ⭐ Projetos em Destaque
 
 <p align="left">
-  <a href="https://github.com/KauzCoder/nutri-lorena-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=KauzCoder&repo=nutri-lorena-app&theme=gruvbox&hide_border=true" alt="Nutri Lorena App — repositório" />
-  </a>
-  <br />
-  <a href="https://github.com/KauzCoder/nutri-lorena-app"><strong>Nutri Lorena App</strong></a>
-</p>
-
-<p align="left">
   <a href="https://github.com/KauzCoder/js-coding-notes.git">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=KauzCoder&repo=js-coding-notes&theme=gruvbox&hide_border=true" />
   </a>
