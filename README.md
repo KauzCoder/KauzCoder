@@ -108,7 +108,7 @@ Stack planejada: `Angular` · `NestJS` · `PostgreSQL/PostGIS` · `Python` · `D
 
 ## 04 / Experiência profissional
 
-**Voluntário Civil Assistente de Logística e Tecnologia** — Polícia Militar do Estado do Pára
+**Voluntário Civil Assistente de Logística e Tecnologia** — Polícia Militar do Estado do Pará
 `2025 — atual`
 
 - Controle e conferência patrimonial de mais de **4.000 itens** do CFAP.
@@ -126,17 +126,71 @@ Stack planejada: `Angular` · `NestJS` · `PostgreSQL/PostGIS` · `Python` · `D
 Coordenação, apresentação, mentoria e avaliação de equipes do ensino médio.
 
 <details>
-<summary><strong>Certificações Alura · 66 horas</strong></summary>
+<summary><strong>Certificações Alura · 359 horas</strong></summary>
 <br>
 
-| Curso / tema | Carga horária |
-| :--- | ---: |
-| SQL | 34h |
-| React 19 | 10h |
-| JavaScript e CRUD HTTP | 8h |
-| Docker | 8h |
-| Swagger/OpenAPI | 6h |
+<p>
+  <code>mar/2025 — jul/2026</code> ·
+  <b><a href="https://cursos.alura.com.br/user/caveirafrakau/fullCertificate/67df5a7bd6c988a2ab2c8c83880a286d">↗ Ver certificado completo</a></b>
+</p>
 
+<details open>
+  <summary><b><code>01</code> Front-end · 156h</b></summary>
+  <br>
+  <table>
+    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
+    <tr><td>JavaScript (lógica, tipos, arrays, funções, objetos, DOM)</td><td align="right">78h</td></tr>
+    <tr><td>HTML e CSS (Flexbox, responsividade, mobile-first)</td><td align="right">48h</td></tr>
+    <tr><td>React 19 e React full stack (JSX, componentes, useState, form actions)</td><td align="right">22h</td></tr>
+    <tr><td>JavaScript: CRUD com requisições HTTP</td><td align="right">8h</td></tr>
+  </table>
+</details>
+
+<details open>
+  <summary><b><code>02</code> Back-end · 66h</b></summary>
+  <br>
+  <table>
+    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
+    <tr><td>Node.js e Express (APIs REST, MongoDB, filtros, paginação, erros)</td><td align="right">38h</td></tr>
+    <tr><td>ORM com Sequelize e SQLite</td><td align="right">10h</td></tr>
+    <tr><td>Java: primeira aplicação</td><td align="right">8h</td></tr>
+    <tr><td>Swagger/OpenAPI: documentação de APIs REST</td><td align="right">6h</td></tr>
+    <tr><td>Python: condicionais e laços</td><td align="right">4h</td></tr>
+  </table>
+</details>
+
+<details>
+  <summary><b><code>03</code> Banco de dados · 34h</b></summary>
+  <br>
+  <table>
+    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
+    <tr><td>SQL (consultas, Joins, Views, transações, análise de dados)</td><td align="right">34h</td></tr>
+  </table>
+</details>
+
+<details>
+  <summary><b><code>04</code> DevOps e ferramentas · 28h</b></summary>
+  <br>
+  <table>
+    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
+    <tr><td>Git e GitHub (versionamento e colaboração)</td><td align="right">16h</td></tr>
+    <tr><td>Docker: containers</td><td align="right">8h</td></tr>
+    <tr><td>ESLint: padronização de código</td><td align="right">4h</td></tr>
+  </table>
+</details>
+
+<details>
+  <summary><b><code>05</code> Design, dados e gestão · 74h</b></summary>
+  <br>
+  <table>
+    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
+    <tr><td>Figma e UX/UI (componentes, prototipação, teoria das cores)</td><td align="right">52h</td></tr>
+    <tr><td>Looker Studio: relatórios e visualização de dados</td><td align="right">14h</td></tr>
+    <tr><td>Gestão Ágil</td><td align="right">8h</td></tr>
+  </table>
+</details>
+
+<p><b>Em andamento:</b> <code>Next.js + Prisma</code> · <code>React Native + Expo</code> · <code>Testes de API em Node.js</code> · <code>Sequelize avançado</code></p>
 </details>
 
 **Idiomas:** Português nativo · Inglês A2 (em desenvolvimento).
