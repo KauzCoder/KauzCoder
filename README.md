@@ -199,7 +199,15 @@ Coordenação, apresentação, mentoria e avaliação de equipes do ensino médi
 
 ## 06 / Atividade no GitHub
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=KauzCoder&amp;bg_color=080808&amp;color=A57CF8&amp;line=8238F5&amp;point=D5FF00&amp;area=true&amp;area_color=8238F5&amp;hide_border=true&amp;custom_title=KauzCoder%20%2F%20Activity" alt="Gráfico de atividade no GitHub de KauzCoder" width="100%" /></p>
+<p align="center">
+  <a href="https://github.com/KauzCoder">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=KauzCoder&bg_color=080808&color=A57CF8&line=8238F5&point=D5FF00&area=true&area_color=8238F5&hide_border=true&radius=8&custom_title=KAUZCODER%20%2F%20ACTIVITY"
+      alt="GitHub Activity — KauzCoder"
+      width="100%"
+    />
+  </a>
+</p>
 
 <p align="center"><a href="https://github.com/KauzCoder?tab=repositories">Explorar repositórios públicos ↗</a></p>
 
