@@ -3,98 +3,65 @@
   <img src="assets/kauzcoder-banner.svg" width="100%" alt="Kauz Coder — code as identity. Ícone KC construído em linhas de código ao lado de um campo de pixels violeta." />
 </p>
 
-<h1 align="center">Kauã Mendes Fragoso</h1>
-<p align="center"><strong>Desenvolvedor Full Stack Júnior · Backend &amp; Engenharia de Software</strong></p>
-<p align="center">Ciência da Computação — UNAMA · Belém, PA, Brasil</p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/kau%C3%A3-mendes/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Conectar-8238F5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=F5F5F5&amp;labelColor=080808" /></a>
-  <a href="mailto:kauzcoder.dev@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-Contato-D5FF00?style=for-the-badge&amp;logo=gmail&amp;logoColor=A57CF8&amp;labelColor=080808" /></a>
-  <a href="https://github.com/KauzCoder?tab=repositories"><img alt="Repositórios" src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-F5F5F5?style=for-the-badge&amp;logo=github&amp;logoColor=F5F5F5&amp;labelColor=080808" /></a>
+  <a href="#sobre"><img src="assets/nav-sobre.svg" height="40" alt="01 Sobre" /></a>
+  <a href="#stack"><img src="assets/nav-stack.svg" height="40" alt="02 Stack" /></a>
+  <a href="#projetos"><img src="assets/nav-projetos.svg" height="40" alt="03 Projetos" /></a>
+  <a href="#conquistas"><img src="assets/nav-conquistas.svg" height="40" alt="04 Conquistas" /></a>
+  <a href="#experiencia"><img src="assets/nav-experiencia.svg" height="40" alt="05 Experiência" /></a>
+  <a href="#contato"><img src="assets/nav-contato.svg" height="40" alt="08 Contato" /></a>
 </p>
 
-<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal: whoami — Kauã Mendes Fragoso, backend e full stack. Foco em backend, full stack e engenharia de software. Disponível para estágio e oportunidades júnior, remoto ou em Belém, PA." /></p>
+<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal: whoami — Kauã Mendes Fragoso, backend e full stack. Conquistas: 3º lugar no Hackathon DIBB 2026 e Sebrae Supernova 2026. Disponível para estágio e oportunidades júnior, remoto ou em Belém, PA." /></p>
 
-## 01 / Sobre mim
+<a name="sobre"></a>
+<img src="assets/h-01.svg" width="100%" alt="01 Sobre mim" />
 
-Sou graduando em **Ciência da Computação na Universidade da Amazônia (UNAMA)**, com experiência prática no desenvolvimento de aplicações web e mobile, especialmente em backend, arquitetura modular e integração de sistemas.
+Sou **Kauã Mendes Fragoso**, graduando em **Ciência da Computação na Universidade da Amazônia (UNAMA)**, em Belém do Pará. Construo aplicações web e mobile com foco em **backend, arquitetura modular e integração de sistemas**.
 
-Trabalho em projetos individuais e colaborativos, da modelagem de dados à implementação de APIs REST, interfaces, autenticação, testes automatizados e integração contínua. Tenho interesse em engenharia de software, segurança de aplicações e infraestrutura.
+Trabalho da modelagem de dados à entrega: APIs REST, autenticação, interfaces, testes automatizados e integração contínua. Gosto de engenharia de software, segurança de aplicações e infraestrutura, e de transformar problemas reais em produto, como no **Rota Viva**, que ficou em **3º lugar no Hackathon DIBB 2026**.
 
 ```yaml
 profile: KauzCoder
 identity: code as identity
 location: Belém, PA — Brasil
-education: Ciência da Computação · 2029
+education: Ciência da Computação · UNAMA · 2029
 focus: [backend, full stack, software engineering]
-availability: estágio | júnior
+now: [Rota Viva, Nutri Lorena Mendes]
+availability: estágio | júnior · remoto ou Belém
 ```
 
-<img src="assets/signal.svg" width="100%" alt="" />
+<a name="stack"></a>
+<img src="assets/h-02.svg" width="100%" alt="02 Stack e ferramentas" />
 
-## 02 / Stack & ferramentas
+<img src="assets/stack.svg" width="100%" alt="Linguagens: TypeScript, JavaScript, SQL. Backend: Node.js, NestJS, Express, REST, Swagger/OpenAPI. Frontend: React, Next.js, Tailwind CSS, TanStack Query, HTML, CSS. Dados: PostgreSQL, PostGIS, Prisma, MySQL, MongoDB, Firestore. Mobile: React Native, Expo, Flutter. Arquitetura e segurança: MVC, arquitetura modular, DTOs, JWT, RBAC. Qualidade e DevOps: Jest, Playwright, GitHub Actions, Docker, Linux, Git. Design e deploy: Figma, Vercel, Render, Neon, Supabase." />
 
-<p align="center"><img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,postgres,prisma,docker&amp;theme=dark&amp;perline=8" alt="TypeScript, Node.js, NestJS, React, Next.js, PostgreSQL, Prisma e Docker" /></p>
+<a name="projetos"></a>
+<img src="assets/h-03.svg" width="100%" alt="03 Projetos" />
 
-| Camada | Tecnologias e práticas |
-| :--- | :--- |
-| `01` Linguagens | TypeScript · JavaScript · SQL |
-| `02` Backend | Node.js · NestJS · Express · REST · Swagger/OpenAPI |
-| `03` Frontend | React · Next.js · Tailwind CSS · TanStack Query · HTML · CSS |
-| `04` Dados | PostgreSQL · Prisma · PostGIS · MySQL · MongoDB · Firestore |
-| `05` Mobile | React Native · Expo · Flutter |
-| `06` Arquitetura & segurança | MVC · Arquitetura modular · DTOs · JWT · RBAC |
-| `07` Qualidade & DevOps | Jest · Playwright · GitHub Actions · Docker · Linux · Git |
-| `08` Design & deploy | Figma · Vercel · Render · Neon · Supabase |
+<img src="assets/card-rotaviva.svg" width="100%" alt="Projeto em destaque. Rota Viva v1.0: plataforma de mobilidade e acessibilidade urbana, 3º lugar no Hackathon DIBB 2026. Projeto em equipe, código privado." />
 
-<img src="assets/signal.svg" width="100%" alt="" />
+<a href="https://nutrilorenamendes.com.br/"><img src="assets/card-nutri.svg" width="100%" alt="Nutri Lorena Mendes: plataforma de atendimento nutricional em Next.js e NestJS, no ar. Clique para acessar." /></a>
 
-## 03 / Projetos selecionados
-
-### `01` Nutri Lorena Mendes
-![Aplicação profissional](https://img.shields.io/badge/APLICA%C3%87%C3%83O-PROFISSIONAL-D5FF00?style=flat-square&labelColor=080808) ![Full Stack](https://img.shields.io/badge/FULL_STACK-8238F5?style=flat-square&labelColor=080808) ![No ar](https://img.shields.io/badge/STATUS-NO_AR-D5FF00?style=flat-square&labelColor=080808)
-
-Plataforma web de atendimento nutricional com agendamentos, área do paciente e painel administrativo.
-
-- API modular, controle de acesso e sessões JWT revogáveis.
-- Banco relacional, migrations e integração de e-mail com Resend.
-- Testes unitários e de ponta a ponta (E2E).
-
-`Next.js` · `TypeScript` · `NestJS` · `Prisma` · `PostgreSQL`
-
-**[↗ Acessar plataforma](https://nutrilorenamendes.com.br/)** · Código privado
-
-### `02` Rota Viva v1.0
-![Projeto colaborativo](https://img.shields.io/badge/PROJETO-COLABORATIVO-8238F5?style=flat-square&labelColor=080808) ![Backend](https://img.shields.io/badge/BACKEND_%26_ARQUITETURA-A57CF8?style=flat-square&labelColor=080808)
-
-Plataforma de mobilidade e acessibilidade urbana. Minha atuação envolve backend, arquitetura, segurança e integração de sistemas.
-
-- Roteamento Valhalla/OSM, geolocalização, ocorrências e moderação.
-- Autenticação, recursos de PWA offline e dados geoespaciais.
-- CI com GitHub Actions, testes automatizados e build.
-
-`Next.js` · `NestJS` · `PostgreSQL/PostGIS` · `Prisma` · `Docker` · `MapLibre GL`
-
-Projeto em equipe · Código privado
-
-### `03` Comparador de desempenho de algoritmos
-![Mobile](https://img.shields.io/badge/MOBILE-8238F5?style=flat-square&labelColor=080808) ![Código público](https://img.shields.io/badge/C%C3%93DIGO-P%C3%9ABLICO-D5FF00?style=flat-square&labelColor=080808)
-
-Aplicativo mobile de benchmarking de Insertion Sort e Merge Sort, com gráficos, métricas de tempo e operações, e testes.
-
-`React Native` · `Expo` · `TypeScript`
-
-**[↗ Ver repositório](https://github.com/KauzCoder/algorithm-performance-comparator)**
-
-### `04` Território Vivo
-![Em desenvolvimento](https://img.shields.io/badge/STATUS-EM_DESENVOLVIMENTO-A57CF8?style=flat-square&labelColor=080808)
-
-Projeto de inteligência territorial e participação comunitária para o Hackathon Dibb. Atuação no planejamento do MVP, backend e infraestrutura.
-
-Stack planejada: `Angular` · `NestJS` · `PostgreSQL/PostGIS` · `Python` · `Docker`
+<a href="https://github.com/KauzCoder/algorithm-performance-comparator"><img src="assets/card-algoritmos.svg" width="100%" alt="Comparador de desempenho de algoritmos: app mobile em React Native. Clique para ver o repositório." /></a>
 
 <details>
-<summary><strong>+ Outros projetos</strong></summary>
+<summary><strong>+ Ideias e projetos planejados</strong></summary>
+<br>
+
+Ainda não saíram do papel. Estão aqui para mostrar o que venho desenhando, não como entregas.
+
+| Projeto | Estágio | O que pretende resolver |
+| :--- | :--- | :--- |
+| **Notaly** | ![Ideia](https://img.shields.io/badge/IDEIA-A57CF8?style=flat-square&labelColor=080808) | SaaS de correção de provas para instituições, com painéis por perfil e planos com limites de alunos e professores. |
+| **Território Vivo** | ![Ideia](https://img.shields.io/badge/IDEIA-A57CF8?style=flat-square&labelColor=080808) | Inteligência territorial e participação comunitária. Planejamento do MVP, backend e infraestrutura. |
+| **SIG-P4** | ![Planejado](https://img.shields.io/badge/PLANEJADO-8238F5?style=flat-square&labelColor=080808) | Gestão patrimonial com movimentações, pendências, auditoria e acesso por perfil, mais um painel no Looker Studio. |
+| **SIGRA** | ![Em design](https://img.shields.io/badge/EM_DESIGN-8238F5?style=flat-square&labelColor=080808) | Painel administrativo de gerenciamento de reserva, com design próprio no Figma. |
+
+</details>
+
+<details>
+<summary><strong>+ Projetos acadêmicos</strong></summary>
 <br>
 
 | Projeto | Descrição | Código |
@@ -104,116 +71,39 @@ Stack planejada: `Angular` · `NestJS` · `PostgreSQL/PostGIS` · `Python` · `D
 
 </details>
 
-<img src="assets/signal.svg" width="100%" alt="" />
+<a name="conquistas"></a>
+<img src="assets/h-04.svg" width="100%" alt="04 Conquistas" />
 
-## 04 / Experiência profissional
+<img src="assets/conquistas.svg" width="100%" alt="3º lugar no Hackathon DIBB 2026, em Belém, com o Rota Viva. Sebrae Supernova 2026, 3ª temporada, também com o Rota Viva." />
 
-**Voluntário Civil Assistente de Logística e Tecnologia** — Polícia Militar do Estado do Pará
-`2025 — atual`
+<a name="experiencia"></a>
+<img src="assets/h-05.svg" width="100%" alt="05 Experiência" />
 
-- Controle e conferência patrimonial de mais de **4.000 itens** do CFAP.
-- Organização de dados e dashboards no Looker Studio.
-- Triagem de computadores, suporte técnico inicial e documentação das demandas operacionais.
+<img src="assets/experiencia.svg" width="100%" alt="2025 até hoje: Assistente de Logística e Tecnologia no Comando Geral da Polícia Militar. Controle e conferência de mais de 4.000 itens patrimoniais do CFAP, dados e dashboards no Looker Studio, triagem de computadores, suporte técnico e documentação." />
 
-<img src="assets/signal.svg" width="100%" alt="" />
+<a name="formacao"></a>
+<img src="assets/h-06.svg" width="100%" alt="06 Formação" />
 
-## 05 / Formação & certificações
+<img src="assets/formacao.svg" width="100%" alt="Bacharelado em Ciência da Computação na UNAMA, conclusão prevista em 2029. Hackathon Escola Digital (APEX/UNAMA): coordenação, mentoria e avaliação de equipes do ensino médio. Português nativo, inglês A2. Certificações Alura, 66 horas: SQL 34h, React 19 10h, JavaScript e CRUD HTTP 8h, Docker 8h, Swagger/OpenAPI 6h." />
 
-**Bacharelado em Ciência da Computação** — Universidade da Amazônia (UNAMA)  
-`Em andamento · Conclusão prevista em 2029`
+<a name="atividade"></a>
+<img src="assets/h-07.svg" width="100%" alt="07 Atividade" />
 
-**Hackathon Escola Digital — Do Problema ao MVP (APEX/UNAMA)**  
-Coordenação, apresentação, mentoria e avaliação de equipes do ensino médio.
+<p align="center"><img src="https://raw.githubusercontent.com/KauzCoder/KauzCoder/output/kauz-snake.svg" width="100%" alt="Animação das contribuições de KauzCoder no GitHub, em violeta e lime" /></p>
 
-<details>
-<summary><strong>Certificações Alura · 359 horas</strong></summary>
-<br>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=KauzCoder&amp;bg_color=080808&amp;color=A57CF8&amp;line=8238F5&amp;point=D5FF00&amp;area=true&amp;area_color=8238F5&amp;hide_border=true&amp;custom_title=KauzCoder%20%2F%20Activity" alt="Gráfico de atividade no GitHub de KauzCoder" width="100%" /></p>
 
-<p>
-  <code>mar/2025 — jul/2026</code> ·
-  <b><a href="https://cursos.alura.com.br/user/caveirafrakau/fullCertificate/67df5a7bd6c988a2ab2c8c83880a286d">↗ Ver certificado completo</a></b>
-</p>
+<a name="contato"></a>
+<img src="assets/h-08.svg" width="100%" alt="08 Contato" />
 
-<details open>
-  <summary><b><code>01</code> Front-end · 156h</b></summary>
-  <br>
-  <table>
-    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
-    <tr><td>JavaScript (lógica, tipos, arrays, funções, objetos, DOM)</td><td align="right">78h</td></tr>
-    <tr><td>HTML e CSS (Flexbox, responsividade, mobile-first)</td><td align="right">48h</td></tr>
-    <tr><td>React 19 e React full stack (JSX, componentes, useState, form actions)</td><td align="right">22h</td></tr>
-    <tr><td>JavaScript: CRUD com requisições HTTP</td><td align="right">8h</td></tr>
-  </table>
-</details>
-
-<details open>
-  <summary><b><code>02</code> Back-end · 66h</b></summary>
-  <br>
-  <table>
-    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
-    <tr><td>Node.js e Express (APIs REST, MongoDB, filtros, paginação, erros)</td><td align="right">38h</td></tr>
-    <tr><td>ORM com Sequelize e SQLite</td><td align="right">10h</td></tr>
-    <tr><td>Java: primeira aplicação</td><td align="right">8h</td></tr>
-    <tr><td>Swagger/OpenAPI: documentação de APIs REST</td><td align="right">6h</td></tr>
-    <tr><td>Python: condicionais e laços</td><td align="right">4h</td></tr>
-  </table>
-</details>
-
-<details>
-  <summary><b><code>03</code> Banco de dados · 34h</b></summary>
-  <br>
-  <table>
-    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
-    <tr><td>SQL (consultas, Joins, Views, transações, análise de dados)</td><td align="right">34h</td></tr>
-  </table>
-</details>
-
-<details>
-  <summary><b><code>04</code> DevOps e ferramentas · 28h</b></summary>
-  <br>
-  <table>
-    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
-    <tr><td>Git e GitHub (versionamento e colaboração)</td><td align="right">16h</td></tr>
-    <tr><td>Docker: containers</td><td align="right">8h</td></tr>
-    <tr><td>ESLint: padronização de código</td><td align="right">4h</td></tr>
-  </table>
-</details>
-
-<details>
-  <summary><b><code>05</code> Design, dados e gestão · 74h</b></summary>
-  <br>
-  <table>
-    <tr><th align="left">Curso / tema</th><th align="right">Carga horária</th></tr>
-    <tr><td>Figma e UX/UI (componentes, prototipação, teoria das cores)</td><td align="right">52h</td></tr>
-    <tr><td>Looker Studio: relatórios e visualização de dados</td><td align="right">14h</td></tr>
-    <tr><td>Gestão Ágil</td><td align="right">8h</td></tr>
-  </table>
-</details>
-
-<p><b>Em andamento:</b> <code>Next.js + Prisma</code> · <code>React Native + Expo</code> · <code>Testes de API em Node.js</code> · <code>Sequelize avançado</code></p>
-</details>
-
-**Idiomas:** Português nativo · Inglês A2 (em desenvolvimento).
-
-<img src="assets/signal.svg" width="100%" alt="" />
-
-## 06 / Atividade no GitHub
+<img src="assets/contato.svg" width="100%" alt="Vamos construir algo juntos. Disponível para estágio e júnior, remoto ou em Belém, PA." />
 
 <p align="center">
-  <a href="https://github.com/KauzCoder">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=KauzCoder&bg_color=080808&color=A57CF8&line=8238F5&point=D5FF00&area=true&area_color=8238F5&hide_border=true&radius=8&custom_title=KAUZCODER%20%2F%20ACTIVITY"
-      alt="GitHub Activity — KauzCoder"
-      width="100%"
-    />
-  </a>
+  <a href="https://www.linkedin.com/in/kau%C3%A3-mendes/"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
+  <a href="mailto:kauzcoder.dev@gmail.com"><img src="assets/btn-email.svg" height="52" alt="E-mail: kauzcoder.dev@gmail.com" /></a>
+  <a href="https://github.com/KauzCoder?tab=repositories"><img src="assets/btn-github.svg" height="52" alt="Repositórios no GitHub" /></a>
 </p>
 
-<p align="center"><a href="https://github.com/KauzCoder?tab=repositories">Explorar repositórios públicos ↗</a></p>
-
 <br>
-
-<p align="center"><img src="assets/kc-icon.svg" width="72" alt="Ícone Kauz Coder" /></p>
-<p align="center"><strong>CODE AS IDENTITY</strong></p>
-<p align="center">ESTRATÉGIA &nbsp;·&nbsp; CRIAÇÃO &nbsp;·&nbsp; TECNOLOGIA<br>Onde tecnologia, criação e estratégia se conectam.</p>
-<p align="center"><a href="https://www.linkedin.com/in/kau%C3%A3-mendes/">Vamos nos conectar ↗</a></p>
+<p align="center"><img src="assets/kc-icon.svg" width="56" alt="Ícone Kauz Coder" /><br><sub><b>KAUZ CODER</b> · CODE AS IDENTITY · ESTRATÉGIA · CRIAÇÃO · TECNOLOGIA</sub></p>
+<p align="center"><img src="assets/signal.svg" width="100%" alt="" /></p>

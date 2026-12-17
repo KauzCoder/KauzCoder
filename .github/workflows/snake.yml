@@ -1,31 +1,20 @@
-name: Generate Snake
-
+# Gera a animação de contribuições nas cores Kauz Coder e publica no branch "output".
+name: kauz-snake
 on:
-  schedule:
-    - cron: "0 */6 * * *"
+  schedule: [{ cron: "0 3 * * *" }]   # todo dia, 00:00 em Belém
   workflow_dispatch:
-
-permissions:
-  contents: write
-
+  push: { branches: [main] }
+permissions: { contents: write }
 jobs:
-  generate:
+  snake:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    
     steps:
-      - name: Generate github-contribution-grid-snake.svg
-        uses: Platane/snk/svg-only@v3
+      - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          
-      - name: Push github-contribution-grid-snake.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+            dist/kauz-snake.svg?color_snake=#D5FF00&color_dots=#141414,#2a1650,#4b2496,#8238F5,#A57CF8&color_background=#080808
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
