@@ -1,0 +1,33 @@
+# Gera os gráficos do perfil na identidade Kauz Coder e publica no branch "output".
+# Não depende de serviços externos: usa só a API do GitHub.
+name: kauz-graphics
+on:
+  schedule: [{ cron: "0 3 * * *" }]   # todo dia, 00:00 em Belém
+  workflow_dispatch:
+  push: { branches: [main] }
+permissions: { contents: write }
+jobs:
+  graphics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install fonttools
+      - name: Gráfico de contribuições
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python .github/scripts/activity.py
+      - name: Animação da cobrinha
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/kauz-snake.svg?color_snake=#D5FF00&color_dots=#161616,#2a1650,#4b2496,#8238F5,#A57CF8&color_background=#080808
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
