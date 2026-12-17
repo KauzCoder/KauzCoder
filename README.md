@@ -91,8 +91,6 @@ Ainda não saíram do papel. Estão aqui para mostrar o que venho desenhando, n�
 
 <p align="center"><img src="https://raw.githubusercontent.com/KauzCoder/KauzCoder/output/kauz-snake.svg" width="100%" alt="Animação das contribuições de KauzCoder no GitHub, em violeta e lime" /></p>
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=KauzCoder&amp;bg_color=080808&amp;color=A57CF8&amp;line=8238F5&amp;point=D5FF00&amp;area=true&amp;area_color=8238F5&amp;hide_border=true&amp;custom_title=KauzCoder%20%2F%20Activity" alt="Gráfico de atividade no GitHub de KauzCoder" width="100%" /></p>
-
 <a name="contato"></a>
 <img src="assets/h-08.svg" width="100%" alt="08 Contato" />
 
